@@ -4,7 +4,7 @@
 
 QuickLog is a lightweight GUI application designed to capture fleeting thoughts, ideas, or tasks instantly without breaking your flow. It avoids the friction of opening heavy note-taking apps when all you need to do is write one line of text.
 
-> **Project Status:** Week 1 of [52 Weeks, 52 Challenges](https://www.linkedin.com/in/saxenasamarthsamarth7) 🚀
+> **Project Status:** Week 1 of [52 Weeks, 52 Challenges](www.linkedin.com/in/saxenasamarth7) 🚀
 > *Built while recovering from a fever, proving that consistency > perfection.*
 
 ---
